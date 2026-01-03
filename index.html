@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Quiz App</h1>
+
+    <div id="quizBox" class="card">
+      <div id="questionBox" class="question">Question will appear here</div>
+
+      <div id="options" class="options">
+        <!-- Options inserted here -->
+      </div>
+
+      <div class="controls">
+        <button id="prevBtn" class="btn">Previous</button>
+        <button id="nextBtn" class="btn">Next</button>
+      </div>
+
+      <div class="bottom-row">
+        <div id="progress">Question 0 / 0</div>
+        <div id="score" class="score">Score: 0</div>
+      </div>
+
+      <div class="actions">
+        <button id="submitBtn" class="btn primary">Submit Quiz</button>
+        <button id="restartBtn" class="btn">Restart</button>
+      </div>
+    </div>
+
+    <div id="resultBox" class="card hidden">
+      <h2>Result</h2>
+      <p id="resultText"></p>
+      <button id="playAgainBtn" class="btn">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
